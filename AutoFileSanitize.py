@@ -4,7 +4,7 @@
 #  Description : Automated script to scan directories and remove 
 #                empty (zero-byte) files with logging support.
 #  Author      : Harshad Ashok Gangarde
-#  Date        : 09/07/2026
+#  Date        : 20/07/2026
 #
 #-------------------------------------------------------------------
 
