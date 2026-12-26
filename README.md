@@ -9,7 +9,7 @@ An automated Python script to scan directories, detect empty (zero-byte) files, 
 * 🔍 Recursively scans directories
 * 🗑️ Automatically deletes empty (0-byte) files
 * 📊 Displays total files scanned and deleted
-* 📝 Generates detailed log files
+* 📝 Generates detailed log file
 * ⏱️ Runs automatically at scheduled intervals
 * 📁 Stores logs in a separate `logs/` folder
 
